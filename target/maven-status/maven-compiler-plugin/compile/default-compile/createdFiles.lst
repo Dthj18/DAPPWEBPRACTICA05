@@ -1,0 +1,5 @@
+dao/DepartamentoDAO.class
+util/HibernateUtil.class
+model/Departamento.class
+dao/EmpleadoDAO.class
+model/Empleado.class
